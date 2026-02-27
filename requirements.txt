@@ -1,0 +1,30 @@
+# Policy-Decode AI — Dependencies
+# Install with: pip install -r requirements.txt
+
+# PDF Parsing
+pdfplumber>=0.11.0
+PyMuPDF>=1.24.0          # fallback parser
+
+# LangChain ecosystem (modular v0.2+ packages)
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.3.0
+langchain-chroma>=0.1.4
+langchain-google-genai>=2.0.0
+
+# Vector DB — PINNED: 1.5.1 uses PersistentClient (stable, no Rust HNSW crash)
+# Do NOT downgrade to 0.4.x (numpy 2.x incompatible)
+# Do NOT upgrade blindly (Rust bindings may crash on some platforms)
+chromadb==1.5.1
+
+# Google Generative AI
+google-generativeai>=0.8.0
+
+# Token counting
+tiktoken>=0.7.0
+
+# Utilities
+python-dotenv>=1.0.0
+rich>=13.7.0              # pretty terminal output (optional)
+streamlit>=1.35.0

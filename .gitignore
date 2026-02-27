@@ -1,0 +1,24 @@
+# Policy-Decode AI
+
+# Environment
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Vector store (large, regenerated from PDFs)
+data/chroma_store/
+
+# Raw PDFs (may be confidential)
+data/raw/*.pdf
+
+# Python venv
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
