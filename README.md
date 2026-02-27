@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Policy-Decode AI 🏥
 
 > **Health Insurance Policy Simplifier** — Ask plain-English questions about your insurance policy and get Yes/No answers with exact page + clause citations.
@@ -110,3 +111,6 @@ Policy-Decode AI/
 | Vector DB | `Chroma` (local persistent) |
 | LLM | `gpt-4o-mini` |
 | Orchestration | LangChain LCEL |
+=======
+# policy-decodeAI
+>>>>>>> 22e4288314707c3b2e950d47ad9809b1c316cf35
